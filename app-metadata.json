@@ -1,0 +1,13 @@
+{
+  "name": "Lychee",
+  "source": "https://lycheeorg.github.io/",
+  "docker_image": "linuxserver/lychee:7.13.0",
+  "version": "7.13.0",
+  "repository": "https://github.com/waskevin/tnas-app-lychee",
+  "architectures": [
+    "linux/amd64",
+    "linux/arm64"
+  ],
+  "description": "Lychee container application prepared for TerraMaster TOS",
+  "submission_status": "not_submitted"
+}
