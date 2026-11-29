@@ -22,10 +22,10 @@ Lychee 是一个可在自有 NAS 上运行的容器应用。
 ## Docker 运行示例
 
 ```bash
-docker run -d --name lychee --restart unless-stopped -e TZ=Asia/Shanghai linuxserver/lychee:7.13.0
+docker compose up -d
 ```
 
-如应用提供 Web UI，请根据上游文档和镜像暴露端口配置 TOS 应用端口映射；不要直接复用系统保留端口。数据目录应映射到 NAS 应用数据目录，以便升级和备份。
+官方 LinuxServer 镜像使用容器端口 80、`/config` 配置目录和 `/pictures` 照片目录。本 TOS 包映射宿主机 10065，使用 SQLite 持久化到 `/config/lychee.sqlite`，照片持久化到 `./pictures`。
 
 ## 配置与数据
 
