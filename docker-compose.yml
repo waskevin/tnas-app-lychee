@@ -4,3 +4,14 @@ services:
     restart: unless-stopped
     environment:
       TZ: Asia/Shanghai
+      PUID: 1000
+      PGID: 1000
+      DB_CONNECTION: sqlite
+      DB_DATABASE: /config/lychee.sqlite
+      APP_NAME: Lychee
+      APP_URL: http://localhost:10065
+    ports:
+      - "10065:80"
+    volumes:
+      - ./config:/config
+      - ./pictures:/pictures
